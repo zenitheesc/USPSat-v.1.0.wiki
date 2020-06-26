@@ -11,6 +11,7 @@ The Embedded System was composed by six subsystems:
 * Comanding and Data Handling
 * Computational Vision 
 * Atittude Control 
+
 You can see the project in details on [Project Documentation](https://github.com/zenitheesc/USPSat-v.1.0/blob/master/USPSat_Report.pdf)
 
 <p align = "center">
