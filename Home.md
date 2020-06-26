@@ -11,6 +11,7 @@ The Embedded System was composed by six subsystems:
 * Comanding and Data Handling
 * Computational Vision 
 * Atittude Control 
+You can see the project in details on [Project Documentation](https://github.com/zenitheesc/USPSat-v.1.0/blob/master/USPSat_Report.pdf)
 
 <p align = "center">
 <img src="https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/20190706_203958.jpg" alt="drawing" width="300" align="center"/>
@@ -18,4 +19,3 @@ The Embedded System was composed by six subsystems:
 <img src="https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/20190722_043926.jpg" alt="drawing" width="300" align="center"/>
 </p>
 
-([Project Documentation](https://github.com/zenitheesc/USPSat-v.1.0/blob/master/USPSat_Report.pdf))
